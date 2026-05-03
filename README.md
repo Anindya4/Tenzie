@@ -54,7 +54,7 @@ Tenzies/
 1. Clone or navigate to the project directory:
 ```bash
 git clone git@github.com:Anindya4/Tenzie.git
-cd Tenzies
+cd Tenzie
 ```
 
 2. Install dependencies:
